@@ -10,7 +10,7 @@ const ll BIG = 1e9 + 7;
 
 void run()
 {
-
+    
 }
 
 int main()
