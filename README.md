@@ -1,145 +1,188 @@
-# Resumo da Proposta
+## Resumo do Projeto
 
-O presente projeto para a disciplina MAC0214 (Atividade Curricular em Cultura e Extensão) propõe um programa de treinamento em programação competitiva, com carga horária planejada de 115 horas distribuídas ao longo de 15 semanas. O trabalho será executado em equipe, em parceria com os colegas Bruno Rangel e Lucas de Azevedo. A metodologia do projeto é dividida em dois eixos: Fundamentação e Prática Individual, baseada na leitura da referência Competitive Programmer's Handbook (CPH) e na aplicação dos conceitos na resolução de problemas de plataformas como o CSES (https://cses.fi) e o AtCoder (https://atcoder.jp); e Simulação e Trabalho em Equipe, focado na participação virtual em competições e simulações de competições através da plataforma Codeforces (https://codeforces.com/), com dificuldade progressiva e sessões de revisão e estudo das resoluções oficiais. O objetivo central da proposta é desenvolver a capacidade de resolução de problemas computacionais sob restrições de tempo e memória, além de aprimorar o gerenciamento de tempo de máquina (divisão de teclado) e a habilidade de descrever verbalmente as soluções algorítmicas de maneira clara.
+O projeto desenvolvido para a disciplina MAC0214 (Atividade Curricular em Cultura e Extensão) consistiu em um programa de treinamento em programação competitiva, realizado ao longo de 15 semanas, em parceria com Bruno Rangel e Lucas de Azevedo. Partindo de conhecimentos prévios de algoritmos e estruturas de dados adquiridos no curso, buscamos desenvolver uma rotina estruturada de estudos e prática para aprimorar nossa capacidade de resolver problemas computacionais de maneira eficiente.
 
-- Orientador: Yan Couto (yancouto@ime.usp.br)
+O treinamento foi dividido em dois eixos complementares. **Fundamentação e Prática Individual** envolveu a leitura do *Competitive Programmer's Handbook* (CPH) e a resolução de exercícios, principalmente das plataformas [CSES](https://cses.fi) e [AtCoder](https://atcoder.jp), explorando progressivamente diferentes técnicas e tópicos algorítmicos. **Simulação e Trabalho em Equipe** consistiu na participação em contests virtuais e simulações de competições por meio da plataforma [Codeforces](https://codeforces.com), acompanhadas de sessões de upsolving, revisão e estudo de soluções, buscando aprimorar tanto o raciocínio algorítmico quanto a colaboração durante as competições.
 
-# Planejamento Mensal
+Ao longo do projeto, buscamos desenvolver a capacidade de encontrar soluções sob restrições de tempo e memória, melhorar o gerenciamento do tempo durante as competições — incluindo a divisão de teclado entre os integrantes — e praticar a comunicação e a explicação clara de ideias e soluções algorítmicas.
 
-## Agosto
+**Orientador:** Yan Couto (yancouto@ime.usp.br)
 
-### 17/08 -- 23/08 | Complexidade e Estruturas Nativas (STL) (7h)
-- **Estudo Individual (4h):**
-  - **Leitura CPH:** Capítulos 1 (Introduction), 2 (Time complexity) e 4 (Data structures).
-  - **Foco:** Operações em O(log N) com set, map e priority_queue.
-  - **Exercícios:** CSES (Distinct Numbers, Concert Tickets, Repetitions, Room Allocation, Traffic Lights).
-- **Estudo em Grupo (3h):**
-  - **Simulado (2.5h):** Virtual Participation Codeforces Round 1090 (Div. 4).
-  - **Revisão e Upsolving (30 min):** Revisar/pesquisar resoluções e avaliar desempenho.
+---
 
-### 24/08 -- 30/08 | Ordenação, Busca Binária e Prefix Sums (7h)
-- **Estudo Individual (4h):**
-  - **Leitura CPH:** Capítulo 3 (Sorting).
-  - **Foco:** std::sort, soma de prefixos e busca binária na resposta.
-  - **Exercícios:** CSES (Ferris Wheel, Subarray Sums II, Factory Machines, Array Division, Max Subarray Sum II).
-- **Estudo em Grupo (3h):**
-  - **Simulado (2.5h):** Virtual Participation Codeforces Round 1114 (Div. 3).
-  - **Revisão e Upsolving (30 min):** Revisar/pesquisar resoluções e avaliar desempenho.
+**Período:** agosto a novembro de 2026  
+**Carga horária total:** 112h15min
 
-## Setembro
 
-### 31/08 -- 06/09 | Two Pointers e Sliding Window (9h)
-- **Estudo Individual (4h):**
-  - **Leitura CPH:** Capítulo 8 (Amortized analysis).
-  - **Foco:** Iteração com dois ponteiros independentes e controle de estado em janela deslizante.
-  - **Exercícios:** CSES (Sum of Two Values, Subarray Distinct Values, Sum of Four Values, Sliding Median).
-- **Estudo em Grupo (5h):**
-  - **Simulado (5h):** CodeForces Gym - ICPC 2026 Online Challenge 1.
+## Complexidade e Estruturas Nativas (STL) — 9h30min
 
-### 07/09 -- 13/09 | Busca Completa e Manipulação de Bits (7h)
-- **Estudo Individual (4h):**
-  - **Leitura CPH:** Capítulos 5 (Complete search) e 10 (Bit manipulation).
-  - **Foco:** Backtracking recursivo e representação de conjuntos via bitmask.
-  - **Exercícios:** CSES (Apple Division, Creating Strings, Chessboard and Queens, Meet in the Middle).
-- **Estudo em Grupo (3h):**
-  - **Simulado (2.5h):** Virtual Participation Educational Codeforces Round 193 (Rated for Div. 2).
-  - **Revisão e Upsolving (30 min):** Revisar/pesquisar resoluções e avaliar desempenho.
+- **16/08/2026 — 2h:** Leitura dos capítulos 1, 2 e 4 do *Competitive Programmer’s Handbook* (CPH).
+- **17/08/2026 — 2h:** Exercícios individuais:
+  - [Distinct Numbers](https://cses.fi/problemset/task/1621)
+  - [Concert Tickets](https://cses.fi/problemset/task/1091)
+  - [Repetitions](https://cses.fi/problemset/task/1069)
+- **20/08/2026 — 2h30min:** Exercícios individuais:
+  - [Room Allocation](https://cses.fi/problemset/task/1164)
+  - [Traffic Lights](https://cses.fi/problemset/task/1163)
+- **21/08/2026 — 3h:** Simulado de contest e upsolving.
+  - Contest em grupo: [Codeforces Round 1062 (Div. 4)](https://codeforces.com/contest/2167)
 
-### 14/09 -- 20/09 | Algoritmos Gulosos (Greedy) (7h)
-- **Estudo Individual (4h):**
-  - **Leitura CPH:** Capítulo 6 (Greedy algorithms).
-  - **Foco:** Ordenação de eventos e Interval Scheduling.
-  - **Exercícios:** CSES (Movie Festival, Tasks and Deadlines, Movie Festival II, Stick Lengths).
-- **Estudo em Grupo (3h):**
-  - **Simulado (2.5h):** Virtual Participation Codeforces Round 1059 (Div. 3).
-  - **Revisão e Upsolving (30 min):** Revisar/pesquisar resoluções e avaliar desempenho.
+## Ordenação, Busca Binária e Prefix Sums — 9h
 
-### 21/09 -- 27/09 | Prog. Dinâmica Básica (1D e Grid) (9h)
-- **Estudo Individual (4h):**
-  - **Leitura CPH:** Capítulo 7 (Dynamic programming - Introdução e caminhos).
-  - **Foco:** Modelagem de transição DP[i] = DP[i - 1] + custo e caminhos em matrizes.
-  - **Exercícios:** CSES (Dice Combinations, Minimizing Coins, Grid Paths, Array Description, Counting Towers).
-- **Estudo em Grupo (5h):**
-  - **Simulado (5h):** CodeForces Gym - 2025 Syrian Private Universities Collegiate Programming Contest.
+- **24/08/2026 — 3h30min:**
+  - **30min:** Leitura do capítulo 3 do CPH.
+  - **3h:** Exercícios individuais:
+    - [Ferris Wheel](https://cses.fi/problemset/task/1090)
+    - [Subarray Sums I](https://cses.fi/problemset/task/1660)
+    - [Subarray Sums II](https://cses.fi/problemset/task/1661)
+- **27/08/2026 — 1h:** Exercício [Factory Machines](https://cses.fi/problemset/task/1620).
+- **28/08/2026 — 2h:** Exercício [Array Division](https://cses.fi/problemset/task/1085).
+- **29/08/2026 — 2h30min:** Contest em grupo: [Codeforces Round 993 (Div. 4)](https://codeforces.com/contest/2044).
 
-## Outubro
+## Two Pointers e Sliding Window — 7h
 
-### 28/09 -- 04/10 | Prog. Dinâmica Clássica (Mochila, LIS, LCS) (7h)
-- **Estudo Individual (4h):**
-  - **Leitura CPH:** Capítulo 7 (Dynamic programming - Mochila e Subsequências).
-  - **Foco:** Dimensão restrita DP[i][w] e LIS em O(N log N).
-  - **Exercícios:** CSES (Book Shop, Increasing Subsequence, Projects, Two Sets II), AtCoder DP (LCS).
-- **Estudo em Grupo (3h):**
-  - **Simulado (2.5h):** Virtual Participation Codeforces Round 1113 (Div. 2).
-  - **Revisão e Upsolving (30 min):** Revisar/pesquisar resoluções e avaliar desempenho.
+- **01/09/2026 — 1h:**
+  - **30min:** Leitura do capítulo 8 do CPH (*Amortized Analysis*).
+  - **30min:** Exercício [Sum of Two Values](https://cses.fi/problemset/task/1640).
+- **02/09/2026 — 2h:** Exercícios:
+  - [Sum of Four Values](https://cses.fi/problemset/task/1642)
+  - [Distinct Values Subarrays](https://cses.fi/problemset/task/3420)
+- **05/09/2026 — 1h30min:** Exercício [Sliding Window Median](https://cses.fi/problemset/task/1076).
+- **06/09/2026 — 2h30min:** Contest individual: [Codeforces Round 1119 (Div. 3)](https://codeforces.com/contest/2259).
 
-### 05/10 -- 11/10 | Prog. Dinâmica com Bitmask (7h)
-- **Estudo Individual (4h):**
-  - **Leitura CPH:** Capítulo 10 (Bit manipulation - Aplicação em DP).
-  - **Foco:** Transição de estados restritos usando inteiros DP[mask].
-  - **Exercícios:** CSES (Elevator Rides), AtCoder DP (Matching, Grouping).
-- **Estudo em Grupo (3h):**
-  - **Simulado (2.5h):** Virtual Participation Educational Codeforces Round 188.
-  - **Revisão e Upsolving (30 min):** Revisar/pesquisar resoluções e avaliar desempenho.
+## Busca Completa e Manipulação de Bits — 5h
 
-### 12/10 -- 18/10 | Travessias (DFS / BFS) e Componentes (9h)
-- **Estudo Individual (4h):**
-  - **Leitura CPH:** Capítulos 11 (Basics of graphs) e 12 (Graph traversal).
-  - **Foco:** Implementação em listas de adjacência e grafos implícitos.
-  - **Exercícios:** CSES (Counting Rooms, Labyrinth, Building Roads, Monsters, Round Trip).
-- **Estudo em Grupo (5h):**
-  - **Simulado (5h):** CodeForces Gym - 2026 Uzbekistan Regional Contest.
+- **11/09/2026 — 4h:**
+  - **2h:** Leitura dos capítulos 5 (*Complete Search*) e 10 (*Bit Manipulation*) do CPH.
+  - **2h:** Exercícios:
+    - [Chessboard and Queens](https://cses.fi/problemset/task/1624)
+    - [Meet in the Middle](https://cses.fi/problemset/task/1628)
+    - [Creating Strings](https://cses.fi/problemset/task/1622)
+- **12/09/2026 — 1h:** Exercícios:
+  - [Apple Division](https://cses.fi/problemset/task/1623)
+  - [Hamming Distance](https://cses.fi/problemset/task/2136)
 
-### 19/10 -- 25/10 | Grafos Direcionados, Topo Sort e DSU (7h)
-- **Estudo Individual (4h):**
-  - **Leitura CPH:** Capítulos 15 (Spanning trees) e 16 (Directed graphs).
-  - **Foco:** Detecção de ciclos, Algoritmo de Kahn e Disjoint Set Union.
-  - **Exercícios:** CSES (Course Schedule, Road Reparation, Flight Routes Check, Round Trip II).
-- **Estudo em Grupo (3h):**
-  - **Simulado (2.5h):** Virtual Participation Codeforces Round 1115 (Div. 2).
-  - **Revisão e Upsolving (30 min):** Revisar/pesquisar resoluções e avaliar desempenho.
 
-### 26/10 -- 01/11 | Menor Caminho em Grafos Ponderados (7h)
-- **Estudo Individual (4h):**
-  - **Leitura CPH:** Capítulo 13 (Shortest paths).
-  - **Foco:** Dijkstra, Bellman-Ford e Floyd-Warshall.
-  - **Exercícios:** CSES (Shortest Routes I & II, Flight Discount, Flight Routes).
-- **Estudo em Grupo (3h):**
-  - **Simulado (2.5h):** Mashup Customizado (Vjudge) com problemas clássicos de caminhos mínimos (Codeforces Div. 2).
-  - **Revisão e Upsolving (30 min):** Revisar/pesquisar resoluções e avaliar desempenho.
+## Algoritmos Gulosos (Greedy) — 7h
 
-## Novembro
+- **17/09/2026 — 2h:**
+  - **1h:** Leitura do capítulo 6 do CPH (*Greedy Algorithms*).
+  - **1h:** Exercícios:
+    - [Movie Festival](https://cses.fi/problemset/task/1629)
+    - [Tasks and Deadlines](https://cses.fi/problemset/task/1630)
+- **18/09/2026 — 5h:**
+  - **2h:** Exercícios:
+    - [Movie Festival II](https://cses.fi/problemset/task/1632)
+    - [Stick Lengths](https://cses.fi/problemset/task/1074)
+  - **3h:** Contest em grupo e upsolving: [Codeforces Round 952 (Div. 4)](https://codeforces.com/contest/1985).
 
-### 02/11 -- 08/11 | Consultas em Árvores (MST, Diâmetro e LCA) (9h)
-- **Estudo Individual (4h):**
-  - **Leitura CPH:** Capítulos 14 (Tree algorithms) e 18 (Tree queries).
-  - **Foco:** Pré-processamento com Binary Lifting e diâmetro via DFS dupla.
-  - **Exercícios:** CSES (Tree Diameter, Subordinates, Company Queries I, Distance Queries, Tree Distances I & II).
-- **Estudo em Grupo (5h):**
-  - **Simulado (5h):** CodeForces Gym - Constructor Open Cup 2026.
+## Prog. Dinâmica Básica (1D e Grid) — 9h
 
-### 09/11 -- 15/11 | Estruturas para Intervalos (Range Queries) (7h)
-- **Estudo Individual (4h):**
-  - **Leitura CPH:** Capítulo 9 (Range queries).
-  - **Foco:** Implementação de Fenwick Tree (BIT) e Segment Tree.
-  - **Exercícios:** CSES (Static Range Min, Dynamic Range Sum, Range Update, List Removals).
-- **Estudo em Grupo (3h):**
-  - **Simulado (2.5h):** Virtual Participation Educational Codeforces Round 189.
-  - **Revisão e Upsolving (30 min):** Revisar/pesquisar resoluções e avaliar desempenho.
+- **10/10/2026 — 4h:**
+  - **1h30min:** Leitura do capítulo 7 do CPH (*Dynamic Programming*).
+  - **2h30min:** Exercícios: [Coins (AtCoder DP I)](https://atcoder.jp/contests/dp/tasks/dp_i) e [Dice Combinations](https://cses.fi/problemset/task/1633).
+- **11/10/2026 — 2h30min:** Exercícios:
+  - [Array Description](https://cses.fi/problemset/task/1746)
+  - [Grid Paths](https://cses.fi/problemset/task/1638)
+  - [Counting Towers](https://cses.fi/problemset/task/2413)
+- **20/10/2026 — 2h30min:** Contest em grupo: [Codeforces Round 1125 (Div. 3)](https://codeforces.com/contest/2275).
 
-### 16/11 -- 22/11 | Teoria dos Números e Combinatória (7h)
-- **Estudo Individual (4h):**
-  - **Leitura CPH:** Capítulos 21 (Number theory) e 22 (Combinatorics).
-  - **Foco:** Crivo, exponenciação modular e inverso modular (Fermat).
-  - **Exercícios:** CSES (Exponentiation, Counting Divisors, Binomial Coefficients, Divisor Analysis, Counting Coprime Pairs).
-- **Estudo em Grupo (3h):**
-  - **Simulado (2.5h):** Virtual Participation Codeforces Round 1116 (Div. 2).
-  - **Revisão e Upsolving (30 min):** Revisar/pesquisar resoluções e avaliar desempenho.
+## Prog. Dinâmica Clássica (Mochila, LIS, LCS) — 7h
 
-### 23/11 -- 29/11 | Algoritmos em Strings e Geometria Básica (9h)
-- **Estudo Individual (4h):**
-  - **Leitura CPH:** Capítulos 26 (String algorithms) e 29 (Geometry).
-  - **Foco:** Rolling Hash em O(1) e uso de produto vetorial.
-  - **Exercícios:** CSES (String Matching, Finding Borders, Point Location Test, Line Segment Intersection).
-- **Estudo em Grupo (5h):**
-  - **Simulado (5h):** CodeForces Gym - 2026 ICPC Regionals / Online Challenge Final.
+- **28/10/2026 — 7h:**
+  - **4h30min:** Exercícios:
+    - [Book Shop](https://cses.fi/problemset/task/1158)
+    - [Increasing Subsequence](https://cses.fi/problemset/task/1145)
+    - [Projects](https://cses.fi/problemset/task/1140)
+    - [Two Sets II](https://cses.fi/problemset/task/1093)
+    - [Longest Common Subsequence](https://cses.fi/problemset/task/3403)
+  - **2h30min:** Contest em grupo: [Codeforces Round 1114 (Div. 3)](https://codeforces.com/contest/2254).
+
+## Prog. Dinâmica com Bitmask — 6h15min
+
+- **30/10/2026 — 3h:**
+  - **30min:** Leitura do capítulo 10 do CPH (*Dynamic Programming with Bitmask*).
+  - **2h30min:** Exercícios: [Elevator Rides](https://cses.fi/problemset/task/1653) e [Matching (AtCoder DP O)](https://atcoder.jp/contests/dp/tasks/dp_o).
+- **31/10/2026 — 3h15min:**
+  - **1h:** Exercício [Grouping (AtCoder DP U)](https://atcoder.jp/contests/dp/tasks/dp_u).
+  - **2h15min:** Contest em grupo: [Codeforces Round 1131 (Div. 3)](https://codeforces.com/contest/2278).
+
+## Travessias (DFS / BFS) e Componentes — 8h
+
+- **31/10/2026 — 3h:**
+  - **1h:** Leitura dos capítulos 11 (*Basic Graph Algorithms*) e 12 (*BFS and DFS*) do CPH.
+  - **2h:** Exercícios:
+    - [Counting Rooms](https://cses.fi/problemset/task/1192)
+    - [Labyrinth](https://cses.fi/problemset/task/1193)
+- **03/11/2026 — 3h:** Exercícios:
+  - [Building Roads](https://cses.fi/problemset/task/1666)
+  - [Monsters](https://cses.fi/problemset/task/1194)
+  - *Trip*
+- **16/11/2026 — 2h:** Contest individual: [Codeforces Round 1135 (Div. 2)](https://codeforces.com/contest/2285).
+
+## Grafos Direcionados, Topo Sort e DSU — 8h
+
+- **04/11/2026 — 5h30min:**
+  - **1h30min:** Leitura dos capítulos 15, 16 e 17 do CPH.
+  - **4h:** Exercícios: [Course Schedule](https://cses.fi/problemset/task/1679), *Flights*, [Road Reparation](https://cses.fi/problemset/task/1675) e *Trip*.
+- **21/11/2026 — 2h30min:** Contest individual: [Codeforces Round 1122 (Div. 3)](https://codeforces.com/contest/2266).
+
+## Menor Caminho em Grafos Ponderados — 7h15min
+
+- **07/11/2026 — 3h30min:**
+  - **30min:** Leitura do capítulo 13 do CPH (*Shortest Paths*).
+  - **3h:** Exercícios:
+    - [Shortest Routes I](https://cses.fi/problemset/task/1671)
+    - [Shortest Routes II](https://cses.fi/problemset/task/1672)
+    - [Flight Discount](https://cses.fi/problemset/task/1195)
+- **08/11/2026 — 1h30min:** Exercício [Flight Routes](https://cses.fi/problemset/task/1196).
+- **21/11/2026 — 2h15min:** Contest individual: [Codeforces Round 1109 (Div. 3)](https://codeforces.com/contest/2244).
+
+## Consultas em Árvores (MST, Diâmetro e LCA) — 8h30min
+
+- **09/11/2026 — 4h:**
+  - **1h:** Leitura dos capítulos 14 (*Tree Algorithms*) e 18 (*Tree Queries*) do CPH.
+  - **3h:** Exercícios:
+    - [Tree Diameter](https://cses.fi/problemset/task/1131)
+    - [Subordinates](https://cses.fi/problemset/task/1674)
+    - [Company Queries I](https://cses.fi/problemset/task/1687)
+- **10/11/2026 — 2h:** Exercícios:
+  - [Distance Queries](https://cses.fi/problemset/task/1135)
+  - [Tree Distances I](https://cses.fi/problemset/task/1132)
+  - [Tree Distances II](https://cses.fi/problemset/task/1133)
+- **21/11/2026 — 2h30min:** Contest individual: [Codeforces Round 1103 (Div. 3)](https://codeforces.com/contest/2236).
+
+## Estruturas para Intervalos (Range Queries) — 5h45min
+
+- **12/11/2026 — 30min:** Leitura do capítulo 9 do CPH (*Range Queries*).
+- **14/11/2026 — 3h:** Exercícios:
+  - [Static Range Minimum Queries](https://cses.fi/problemset/task/1647)
+  - [Dynamic Range Sum Queries](https://cses.fi/problemset/task/1648)
+  - [Range Update Queries](https://cses.fi/problemset/task/1651)
+  - [List Removals](https://cses.fi/problemset/task/1749)
+- **25/11/2026 — 2h15min:** Contest individual: [Codeforces Round 1084 (Div. 3)](https://codeforces.com/contest/2200).
+
+## Teoria dos Números e Combinatória — 8h15min
+
+- **15/11/2026 — 5h45min:**
+  - **1h45min:** Leitura dos capítulos 21 (*Number Theory*) e 22 (*Combinatorics*) do CPH.
+  - **4h:** Exercícios:
+    - [Exponentiation](https://cses.fi/problemset/task/1095)
+    - [Divisor Analysis](https://cses.fi/problemset/task/2182)
+    - [Counting Divisors](https://cses.fi/problemset/task/1713)
+    - [Counting Coprime Pairs](https://cses.fi/problemset/task/2417)
+    - [Binomial Coefficients](https://cses.fi/problemset/task/1079)
+- **26/11/2026 — 2h30min:** Contest individual: [Codeforces Round 1133 (Div. 2)](https://codeforces.com/contest/2280).
+
+## Algoritmos em Strings e Geometria Básica — 6h45min
+
+- **16/11/2026 — 4h45min:**
+  - **1h45min:** Leitura dos capítulos 26 (*String Algorithms*) e 29 (*Geometry*) do CPH.
+  - **3h:** Exercícios:
+    - [String Matching](https://cses.fi/problemset/task/1753)
+    - [Point Location Test](https://cses.fi/problemset/task/2189)
+    - [Line Segment Intersection](https://cses.fi/problemset/task/2190)
+    - [Finding Borders](https://cses.fi/problemset/task/1732)
+- **27/11/2026 — 2h:** Contest em grupo: [Codeforces Round 1137 (Div. 2)](https://codeforces.com/contest/2289).
+
+---
