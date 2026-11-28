@@ -123,7 +123,7 @@ Ao longo do projeto, buscamos desenvolver a capacidade de encontrar soluções s
 ## Grafos Direcionados, Topo Sort e DSU — 8h
 
 - **04/11/2026 — 5h30min:**
-  - **1h30min:** Leitura dos capítulos 15, 16 e 17 do CPH.
+  - **1h30min:** Leitura dos capítulos 15 e 16 do CPH.
   - **4h:** Exercícios: [Course Schedule](https://cses.fi/problemset/task/1679), *Flights*, [Road Reparation](https://cses.fi/problemset/task/1675) e *Trip*.
 - **21/11/2026 — 2h30min:** Contest individual: [Codeforces Round 1122 (Div. 3)](https://codeforces.com/contest/2266).
 
