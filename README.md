@@ -34,7 +34,6 @@ Ao longo do projeto, buscamos desenvolver a capacidade de encontrar soluções s
   - **30min:** Leitura do capítulo 3 do CPH.
   - **3h:** Exercícios individuais:
     - [Ferris Wheel](https://cses.fi/problemset/task/1090)
-    - [Subarray Sums I](https://cses.fi/problemset/task/1660)
     - [Subarray Sums II](https://cses.fi/problemset/task/1661)
 - **27/08/2026 — 1h:** Exercício [Factory Machines](https://cses.fi/problemset/task/1620).
 - **28/08/2026 — 2h:** Exercício [Array Division](https://cses.fi/problemset/task/1085).
@@ -47,7 +46,7 @@ Ao longo do projeto, buscamos desenvolver a capacidade de encontrar soluções s
   - **30min:** Exercício [Sum of Two Values](https://cses.fi/problemset/task/1640).
 - **02/09/2026 — 2h:** Exercícios:
   - [Sum of Four Values](https://cses.fi/problemset/task/1642)
-  - [Distinct Values Subarrays](https://cses.fi/problemset/task/3420)
+  - [Distinct Values Subarrays II](https://cses.fi/problemset/task/2428)
 - **05/09/2026 — 1h30min:** Exercício [Sliding Window Median](https://cses.fi/problemset/task/1076).
 - **06/09/2026 — 2h30min:** Contest individual: [Codeforces Round 1119 (Div. 3)](https://codeforces.com/contest/2259).
 
@@ -59,9 +58,7 @@ Ao longo do projeto, buscamos desenvolver a capacidade de encontrar soluções s
     - [Chessboard and Queens](https://cses.fi/problemset/task/1624)
     - [Meet in the Middle](https://cses.fi/problemset/task/1628)
     - [Creating Strings](https://cses.fi/problemset/task/1622)
-- **12/09/2026 — 1h:** Exercícios:
-  - [Apple Division](https://cses.fi/problemset/task/1623)
-  - [Hamming Distance](https://cses.fi/problemset/task/2136)
+- **12/09/2026 — 1h:** Exercício [Apple Division](https://cses.fi/problemset/task/1623).
 
 
 ## Algoritmos Gulosos (Greedy) — 7h
@@ -82,7 +79,7 @@ Ao longo do projeto, buscamos desenvolver a capacidade de encontrar soluções s
 
 - **10/10/2026 — 4h:**
   - **1h30min:** Leitura do capítulo 7 do CPH (*Dynamic Programming*).
-  - **2h30min:** Exercícios: [Coins (AtCoder DP I)](https://atcoder.jp/contests/dp/tasks/dp_i) e [Dice Combinations](https://cses.fi/problemset/task/1633).
+  - **2h30min:** Exercícios: [Dice Combinations](https://cses.fi/problemset/task/1633) e [Minimizing Coins](https://cses.fi/problemset/task/1634).
 - **11/10/2026 — 2h30min:** Exercícios:
   - [Array Description](https://cses.fi/problemset/task/1746)
   - [Grid Paths](https://cses.fi/problemset/task/1638)
@@ -93,11 +90,11 @@ Ao longo do projeto, buscamos desenvolver a capacidade de encontrar soluções s
 
 - **28/10/2026 — 7h:**
   - **4h30min:** Exercícios:
-    - [Book Shop](https://cses.fi/problemset/task/1158)
+    - [Book Shop](https://cses.fi/problemset/task/1158) (tentativa, sem aceite)
     - [Increasing Subsequence](https://cses.fi/problemset/task/1145)
     - [Projects](https://cses.fi/problemset/task/1140)
     - [Two Sets II](https://cses.fi/problemset/task/1093)
-    - [Longest Common Subsequence](https://cses.fi/problemset/task/3403)
+    - [LCS (AtCoder DP F)](https://atcoder.jp/contests/dp/tasks/dp_f)
   - **2h30min:** Contest em grupo: [Codeforces Round 1114 (Div. 3)](https://codeforces.com/contest/2254).
 
 ## Prog. Dinâmica com Bitmask — 6h15min
