@@ -2,7 +2,7 @@
 
 O projeto desenvolvido para a disciplina MAC0214 (Atividade Curricular em Cultura e Extensão) consistiu em um programa de treinamento em programação competitiva, realizado ao longo de 15 semanas, em parceria com Bruno Rangel e Lucas de Azevedo. Partindo de conhecimentos prévios de algoritmos e estruturas de dados adquiridos no curso, buscamos desenvolver uma rotina estruturada de estudos e prática para aprimorar nossa capacidade de resolver problemas computacionais de maneira eficiente.
 
-O treinamento foi dividido em dois eixos complementares. **Fundamentação e Prática Individual** envolveu a leitura do *Competitive Programmer's Handbook* (CPH) e a resolução de exercícios, principalmente das plataformas [CSES](https://cses.fi) e [AtCoder](https://atcoder.jp), explorando progressivamente diferentes técnicas e tópicos algorítmicos. **Simulação e Trabalho em Equipe** consistiu na participação em contests virtuais e simulações de competições por meio da plataforma [Codeforces](https://codeforces.com), buscando aprimorar tanto o raciocínio algorítmico quanto a colaboração durante as competições.
+O treinamento foi dividido em dois eixos complementares. **Estudo Individual** envolveu a leitura do *Competitive Programmer's Handbook* (CPH) e a resolução de exercícios, principalmente das plataformas [CSES](https://cses.fi) e [AtCoder](https://atcoder.jp), além de contests virtuais individuais no Codeforces, explorando progressivamente diferentes técnicas e tópicos algorítmicos. **Prática em Grupo** consistiu na participação em contests virtuais em grupo, simulando competições, por meio da plataforma [Codeforces](https://codeforces.com), buscando aprimorar tanto o raciocínio algorítmico quanto a colaboração durante as competições.
 
 Ao longo do projeto, buscamos desenvolver a capacidade de encontrar soluções sob restrições de tempo e memória, melhorar o gerenciamento do tempo durante as competições — incluindo a divisão de teclado entre os integrantes — e praticar a comunicação e a explicação clara de ideias e soluções algorítmicas.
 
@@ -24,8 +24,9 @@ Ao longo do projeto, buscamos desenvolver a capacidade de encontrar soluções s
 - **20/08/2026 — 2h30min:** Exercícios individuais:
   - [Room Allocation](https://cses.fi/problemset/task/1164)
   - [Traffic Lights](https://cses.fi/problemset/task/1163)
-- **21/08/2026 — 3h:** Simulado de contest e upsolving.
-  - Contest em grupo: [Codeforces Round 1062 (Div. 4)](https://codeforces.com/contest/2167)
+- **21/08/2026 — 3h:**
+  - **2h30min:** Contest em grupo: [Codeforces Round 1062 (Div. 4)](https://codeforces.com/contest/2167)
+  - **30min:** Upsolving do contest.
 
 ## Ordenação, Busca Binária e Prefix Sums — 9h
 
@@ -74,7 +75,8 @@ Ao longo do projeto, buscamos desenvolver a capacidade de encontrar soluções s
   - **2h:** Exercícios:
     - [Movie Festival II](https://cses.fi/problemset/task/1632)
     - [Stick Lengths](https://cses.fi/problemset/task/1074)
-  - **3h:** Contest em grupo e upsolving: [Codeforces Round 952 (Div. 4)](https://codeforces.com/contest/1985).
+  - **2h30min:** Contest em grupo: [Codeforces Round 952 (Div. 4)](https://codeforces.com/contest/1985).
+  - **30min:** Upsolving do contest.
 
 ## Prog. Dinâmica Básica (1D e Grid) — 9h
 
@@ -101,7 +103,7 @@ Ao longo do projeto, buscamos desenvolver a capacidade de encontrar soluções s
 ## Prog. Dinâmica com Bitmask — 6h15min
 
 - **30/10/2026 — 3h:**
-  - **30min:** Leitura do capítulo 10 do CPH (*Dynamic Programming with Bitmask*).
+  - **30min:** Leitura do capítulo 10 do CPH, seção sobre *Dynamic Programming with Bitmask*.
   - **2h30min:** Exercícios: [Elevator Rides](https://cses.fi/problemset/task/1653) e [Matching (AtCoder DP O)](https://atcoder.jp/contests/dp/tasks/dp_o).
 - **31/10/2026 — 3h15min:**
   - **1h:** Exercício [Grouping (AtCoder DP U)](https://atcoder.jp/contests/dp/tasks/dp_u).
@@ -117,14 +119,14 @@ Ao longo do projeto, buscamos desenvolver a capacidade de encontrar soluções s
 - **03/11/2026 — 3h:** Exercícios:
   - [Building Roads](https://cses.fi/problemset/task/1666)
   - [Monsters](https://cses.fi/problemset/task/1194)
-  - *Trip*
+  - [Round Trip](https://cses.fi/problemset/task/1669)
 - **16/11/2026 — 2h:** Contest individual: [Codeforces Round 1135 (Div. 2)](https://codeforces.com/contest/2285).
 
 ## Grafos Direcionados, Topo Sort e DSU — 8h
 
 - **04/11/2026 — 5h30min:**
   - **1h30min:** Leitura dos capítulos 15 e 16 do CPH.
-  - **4h:** Exercícios: [Course Schedule](https://cses.fi/problemset/task/1679), *Flights*, [Road Reparation](https://cses.fi/problemset/task/1675) e *Trip*.
+  - **4h:** Exercícios: [Course Schedule](https://cses.fi/problemset/task/1679), [Flight Routes Check](https://cses.fi/problemset/task/1682), [Road Reparation](https://cses.fi/problemset/task/1675) e [Round Trip II](https://cses.fi/problemset/task/1678).
 - **21/11/2026 — 2h30min:** Contest individual: [Codeforces Round 1122 (Div. 3)](https://codeforces.com/contest/2266).
 
 ## Menor Caminho em Grafos Ponderados — 7h15min
